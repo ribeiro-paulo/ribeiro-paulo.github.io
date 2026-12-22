@@ -77,15 +77,17 @@ mark{background:none;color:inherit;font-weight:600;box-shadow:inset 0 -.45em 0 r
 
 /* job gallery: add images in each job's gal array */
 .gal{position:relative;margin-top:20px}
-.gal-strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px;overscroll-behavior-x:contain;scrollbar-width:thin}
+.gal-strip{display:flex;gap:12px;overflow:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth}
 .gal-strip a{flex:none;scroll-snap-align:start;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--bg);display:block}
 .gal-strip a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .gal-strip img{display:block;height:200px;width:auto}
-.gal-nav{position:absolute;top:calc(50% - 26px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.15);display:none}
-.gal-nav.prev{left:-10px}.gal-nav.next{right:-10px}
+.gal-nav{position:absolute;top:calc(50% - 22px);width:44px;height:44px;border:0;border-radius:50%;background:rgba(5,8,18,.6);color:#fff;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25);display:none}
+.gal-nav:hover{background:rgba(5,8,18,.8)}
+.gal-nav:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.gal-nav.prev{left:10px}.gal-nav.next{right:10px}
 .gal.over .gal-nav{display:block}
 .gal-nav:disabled{opacity:0;pointer-events:none}
-@media(max-width:640px){.gal-strip img{height:170px}.gal-nav{display:none!important}}
+@media(max-width:640px){.gal-strip img{height:170px}}
 
 
 /* github projects */
@@ -394,7 +396,7 @@ document.getElementById('jobs').innerHTML=jobs.map(j=>`
   <div class="tags">${j.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
   ${j.gal?`<div class="gal" role="region" aria-label="Imagens: ${j.co.replace('&','&amp;')}">
    <button class="gal-nav prev" type="button" aria-label="Imagem anterior">‹</button>
-   <div class="gal-strip" tabindex="0">${j.gal.map(([f,a,w,h])=>`<a href="img/empresas/${f}.webp" target="_blank" rel="noopener"><img src="img/empresas/${f}.webp" alt="${a}" width="${w}" height="${h}" loading="lazy" decoding="async"></a>`).join('')}</div>
+   <div class="gal-strip">${j.gal.map(([f,a,w,h])=>`<a href="img/empresas/${f}.webp" target="_blank" rel="noopener"><img src="img/empresas/${f}.webp" alt="${a}" width="${w}" height="${h}" loading="lazy" decoding="async"></a>`).join('')}</div>
    <button class="gal-nav next" type="button" aria-label="Próxima imagem">›</button>
   </div>`:''}</div>
  </article>`).join('');
