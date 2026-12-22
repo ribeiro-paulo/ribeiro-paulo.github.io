@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paulo Victor — Front-end</title>
-<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, números de impacto, linha do tempo de experiências, projetos em destaque, competências técnicas, formação e contato. Visual de site pessoal com faixa azul, ilustração de mapa de frota e celular de app, também chamado de site-currículo ou landing page de dev.">
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, números de impacto, linha do tempo de experiências, projetos em destaque com capturas de tela de apps e sites, competências técnicas, formação e contato. Visual de site pessoal com faixa azul, ilustração de mapa de frota e celular de app, também chamado de site-currículo ou landing page de dev.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -91,6 +91,32 @@ mark{background:none;color:inherit;font-weight:600;box-shadow:inset 0 -.45em 0 r
 .proj .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .proj .where2{font:500 13px var(--mono);color:var(--mute)}
 .proj .stat{margin-top:auto;font:700 18px Sora,sans-serif;color:var(--coral)}
+.sub{font-size:22px;margin:56px 0 8px}
+.subp{color:var(--mute);margin-bottom:24px}
+
+/* featured projects */
+.feats{display:grid;gap:28px}
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.feat:nth-child(even) .shots{order:2}
+.shots{--c:#2f55ff;background:color-mix(in srgb,var(--c) 22%,var(--bg));display:flex;align-items:center;justify-content:center;gap:14px;padding:clamp(18px,3vw,32px);min-height:300px;position:relative}
+.shots img{display:block;height:auto;border-radius:10px}
+.shots.phone img{width:auto;max-height:380px;max-width:calc((100% - 28px)/3);object-fit:contain;filter:drop-shadow(0 10px 18px rgba(0,0,0,.18))}
+.shots.phone.one img{max-width:60%}
+.shots.web{display:block;padding-bottom:clamp(40px,6vw,64px)}
+.shots.web img{width:88%;box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.shots.web img+img{position:absolute;width:52%;right:clamp(14px,2.5vw,28px);bottom:clamp(14px,2.5vw,24px)}
+.feat .body{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:12px}
+.feat .kind{font:500 13px var(--mono);color:var(--mute)}
+.feat h3{font-size:clamp(22px,2.4vw,28px)}
+.feat .tagline{font-weight:600}
+.feat ul{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--mute);font-size:15px}
+.feat .tags{margin-top:4px}
+.plinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.plink{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--line)}
+.plink.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plink:hover{border-color:var(--blue)}
+.plink:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.plink svg{width:18px;height:18px}
 
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
@@ -122,6 +148,8 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
  .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
  .job{grid-template-columns:minmax(0,1fr);gap:14px}
+ .feat{grid-template-columns:minmax(0,1fr)}
+ .feat:nth-child(even) .shots{order:0}
 }
 @media(max-width:640px){
  .links{display:none}
@@ -253,6 +281,9 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 <section class="band" id="projetos" style="background:var(--card)">
  <div class="wrap">
   <h2>Projetos em destaque</h2>
+  <div class="feats" id="feats"></div>
+  <h3 class="sub">Produtos que construí nas empresas</h3>
+  <p class="subp">Trabalho feito para empresas. Os resultados estão na seção de experiência.</p>
   <div class="projs" id="projs"></div>
  </div>
 </section>
@@ -361,6 +392,53 @@ const art={
  dash:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><rect width="400" height="150" fill="#101828"/><g fill="#2f55ff"><rect x="60" y="80" width="28" height="50" rx="4"/><rect x="100" y="60" width="28" height="70" rx="4"/><rect x="140" y="90" width="28" height="40" rx="4"/><rect x="180" y="40" width="28" height="90" rx="4"/></g><rect x="220" y="30" width="28" height="100" rx="4" fill="#ff6b4a"/><path d="M260 110 C290 90 300 60 340 50" stroke="#7d96ff" stroke-width="4" fill="none"/><circle cx="340" cy="50" r="6" fill="#7d96ff"/></svg>`,
  chat:`<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice"><rect width="400" height="150" fill="#1a2b7a"/><rect x="70" y="30" width="170" height="40" rx="20" fill="#fff"/><rect x="160" y="82" width="170" height="40" rx="20" fill="#ff6b4a"/><circle cx="100" cy="50" r="8" fill="#2f55ff"/><rect x="118" y="45" width="96" height="10" rx="5" fill="#d9e1ff"/><rect x="180" y="97" width="110" height="10" rx="5" fill="#ffd2c7"/><circle cx="312" cy="102" r="8" fill="#fff"/></svg>`
 };
+const gh='https://github.com/ribeiro-paulo/';
+const ico={
+ gh:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>',
+ ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
+};
+const feats=[
+ {n:'Pokédex Web',k:'Web · SPA',c:'#f9c22e',type:'web',
+  img:[['pokedex-lista','Lista de Pokémon em cartões coloridos por tipo, com campo de busca',1200,812],['pokedex-detalhes','Detalhes de um Pokémon com cadeia de evolução e movimentos',1200,812]],
+  t:'Encontre seus Pokémon favoritos.',
+  d:'Aplicação de página única que consome a PokéAPI e mostra cada espécie em um cartão com sprite, tipos e evolução.',
+  f:['Busca por nome em tempo real, sem diferenciar maiúsculas','Cartões com a cor do tipo principal de cada Pokémon','Detalhes com linha do tempo de evolução e lista de movimentos'],
+  tags:['Vue.js 3','Vuetify 3','Vite','REST API'],repo:'pokedex-web',demo:'https://pokedex-web-nu.vercel.app/'},
+ {n:'CHS Sports',k:'Web · Plataforma',c:'#2f6b3a',type:'web',
+  img:[['chs-sports-campeonato','Página de campeonato com tabela de classificação e próximos jogos',1200,728],['chs-sports-atualizacoes','Feed de atualizações das partidas',1200,728]],
+  t:'Crie, acompanhe e gerencie campeonatos esportivos.',
+  d:'Plataforma para organizar campeonatos de basquete, futebol e vôlei, com tabela, próximos jogos e atualizações das partidas.',
+  f:['Cadastro de campeonato com modalidade, formato, datas e regulamento em PDF','Tabela de classificação com pontos, vitórias e aproveitamento','Interface prototipada para seguir campeonatos e times'],
+  tags:['JavaScript','HTML5','CSS3','Bootstrap','Firebase'],repo:'chs-sports'},
+ {n:'Greengrocer',k:'Mobile · E-commerce',c:'#2e9c3a',type:'phone',
+  img:[['greengrocer-home','Tela inicial do Greengrocer com busca, categorias e produtos',410,820]],
+  t:'Hortifrúti direto no celular.',
+  d:'App de compras com categorias, carrinho, pagamento via Pix e acompanhamento do pedido até a entrega.',
+  f:['Busca e filtro por categoria, com preço por quilo ou unidade','Carrinho com ajuste de quantidade e QR Code Pix','Status do pedido e carregamento com shimmer'],
+  tags:['Flutter','Dart','GetX','Pix'],repo:'greengrocer-app'},
+ {n:'EasyLearning',k:'Mobile · Educação',c:'#f05a1e',type:'phone',
+  img:[['easylearning-introducao','Tela de introdução do EasyLearning',466,820],['easylearning-destaques','Tela de destaques com busca e cursos',466,820],['easylearning-aula','Player de aula com material de apoio',466,820]],
+  t:'Estudar nunca foi tão fácil.',
+  d:'App de ensino a distância onde professores criam canais e publicam cursos, e alunos se matriculam e assistem às aulas.',
+  f:['Cursos gratuitos e pagos, com tela de pagamento','Módulos, player de vídeo e material de apoio','Avaliação das aulas e acompanhamento dos cursos'],
+  tags:['Kotlin','Java','Android','Firebase'],repo:'easyLearn'},
+ {n:'Socorra-Me',k:'Mobile · Utilidade pública',c:'#1565c0',type:'phone',
+  img:[['socorrame-principal','Tela principal com botões para chamar polícia, bombeiros, ambulância ou contato',461,820]],
+  t:'Pedido de socorro em poucos toques.',
+  d:'App que obtém a localização por GPS e aciona polícia, bombeiros, ambulância ou os contatos de emergência.',
+  f:['Discagem direta para o serviço escolhido','SMS com o endereço para os contatos de emergência','Cadastro de contatos e login com Firebase Authentication'],
+  tags:['Java','Android','Firebase','GPS'],repo:'SocorraMeV2'}
+];
+document.getElementById('feats').innerHTML=feats.map(p=>`
+ <article class="feat">
+  <div class="shots ${p.type}${p.img.length===1?' one':''}" style="--c:${p.c}">${p.img.map(([f,a,w,h])=>`<img src="img/${f}.webp" alt="${a}" width="${w}" height="${h}" loading="lazy" decoding="async">`).join('')}</div>
+  <div class="body"><span class="kind">${p.k}</span><h3>${p.n}</h3><p class="tagline">${p.t}</p><p>${p.d}</p>
+   <ul>${p.f.map(i=>`<li>${i}</li>`).join('')}</ul>
+   <div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+   <div class="plinks"><a class="plink main" href="${gh+p.repo}" target="_blank" rel="noopener">${ico.gh}Ver código</a>${p.demo?`<a class="plink" href="${p.demo}" target="_blank" rel="noopener">${ico.ext}Ver online</a>`:''}</div>
+  </div>
+ </article>`).join('');
+
 const projs=[
  {pic:'map',t:'Telemetria de frotas em tempo real',w:'Localiza&Co',d:'Mapa com geolocalização, velocidade e comandos remotos de bloqueio e ignição, entregue como micro-frontend Angular.',s:'600 mil+ veículos conectados',tags:['Angular','Micro-frontends','GraphQL','AWS']},
  {pic:'phone',t:'App Preço Justo',w:'Mucuripe',d:'Aplicativo para motoristas encontrarem postos e abastecerem pelo celular.',s:'100 mil+ downloads',tags:['React Native','Expo','TypeScript']},
