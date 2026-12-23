@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paulo Silva — Front-end</title>
-<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, números de impacto, linha do tempo de experiências, projetos em destaque com capturas de tela de apps e sites, competências técnicas, formação e contato. Visual de site pessoal com faixa azul e foto de perfil com cantos arredondados, também chamado de site-currículo ou landing page de dev.">
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, linha do tempo de experiências, projetos em destaque com capturas de tela de apps e sites, competências técnicas, formação e contato. Visual de site pessoal com faixa azul e foto de perfil com cantos arredondados, também chamado de site-currículo ou landing page de dev.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -57,13 +57,6 @@ nav .wrap{display:flex;align-items:center;gap:20px}
 .art img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:28px;box-shadow:0 24px 48px rgba(5,12,50,.35)}
 .where{margin-top:18px;font-size:15px;opacity:.85}
 
-/* numbers */
-.nums{border-bottom:1px solid var(--line)}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.num b{display:block;font:700 clamp(34px,4.4vw,52px)/1 Sora,sans-serif;color:var(--blue);margin-bottom:8px}
-:root[data-theme=dark] .num b{color:#7d96ff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .num b{color:#7d96ff}}
-.num span{color:var(--mute);font-size:15px}
 
 /* timeline */
 
@@ -155,7 +148,6 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 @media(max-width:900px){
  .hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
  .art{justify-self:start;width:min(100%,240px)}
- .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
  .job{grid-template-columns:minmax(0,1fr);gap:14px}
  .pgrid,.pgrid.rev{grid-template-columns:minmax(0,1fr)}
@@ -214,10 +206,6 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
   </div>
  </div>
 </header>
-
-<section class="nums band" aria-label="Números">
- <div class="wrap grid4" id="nums"></div>
-</section>
 
 <section class="band" id="experiencia">
  <div class="wrap">
@@ -286,13 +274,6 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 
 <script>
 {
-const nums=[
- ['7 anos','de experiência profissional em front-end'],
- ['600 mil+','veículos conectados na telemetria da Localiza&Co'],
- ['234 mil','sessões por mês na plataforma de frotas'],
- ['100 mil+','downloads do app Preço Justo']
-];
-document.getElementById('nums').innerHTML=nums.map(([b,s])=>`<div class="num"><b>${b}</b><span>${s}</span></div>`).join('');
 
 const jobs=[
  {co:'Localiza&Co',role:'Desenvolvedor Full Stack (foco Front-end)',from:[2022,7],to:[2026,12],cur:true,
