@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paulo Silva — Front-end</title>
-<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, números de impacto, linha do tempo de experiências, projetos em destaque com capturas de tela de apps e sites, competências técnicas, formação e contato. Visual de site pessoal com faixa azul, ilustração de mapa de frota e celular de app, também chamado de site-currículo ou landing page de dev.">
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, números de impacto, linha do tempo de experiências, projetos em destaque com capturas de tela de apps e sites, competências técnicas, formação e contato. Visual de site pessoal com faixa azul e foto de perfil com cantos arredondados, também chamado de site-currículo ou landing page de dev.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -53,7 +53,8 @@ nav .wrap{display:flex;align-items:center;gap:20px}
 .btn.solid{background:#fff;color:#1a2b7a}
 .btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .btn svg{width:18px;height:18px}
-.art svg{width:100%;height:auto;display:block}
+.art{justify-self:end;width:min(100%,420px)}
+.art img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:28px;box-shadow:0 24px 48px rgba(5,12,50,.35)}
 .where{margin-top:18px;font-size:15px;opacity:.85}
 
 /* numbers */
@@ -153,7 +154,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 
 @media(max-width:900px){
  .hero .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
- .art{max-width:520px}
+ .art{justify-self:start;width:min(100%,360px)}
  .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
  .job{grid-template-columns:minmax(0,1fr);gap:14px}
@@ -208,69 +209,8 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
    <p class="where">Manaus, AM · Disponível para remoto e híbrido</p>
   </div>
 
-  <div class="art" aria-label="Ilustração: mapa de frota com veículos conectados e celular com o app Preço Justo" role="img">
-   <svg viewBox="0 0 520 420">
-    <defs>
-     <linearGradient id="g-map" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#d9e1ff"/></linearGradient>
-     <linearGradient id="g-scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f4fb"/></linearGradient>
-     <clipPath id="c-map"><rect x="20" y="40" width="380" height="300" rx="22"/></clipPath>
-    </defs>
-    <!-- map card shadow + card -->
-    <rect x="30" y="54" width="380" height="300" rx="22" fill="#0d1a5c" opacity=".35"/>
-    <rect x="20" y="40" width="380" height="300" rx="22" fill="url(#g-map)"/>
-    <g clip-path="url(#c-map)">
-     <path d="M20 250 C110 230 150 300 240 280 S360 210 420 230 V340 H20Z" fill="#c9d4ff"/>
-     <path d="M20 120 C90 140 140 90 220 110 S350 150 420 120" stroke="#fff" stroke-width="16" fill="none"/>
-     <path d="M140 40 C150 140 110 220 160 340" stroke="#fff" stroke-width="12" fill="none"/>
-     <path d="M300 40 C280 120 330 200 300 340" stroke="#fff" stroke-width="10" fill="none"/>
-     <path d="M20 200 H420" stroke="#fff" stroke-width="7" fill="none"/>
-     <path d="M70 290 C120 260 160 200 220 190 S300 150 350 100" stroke="#ff6b4a" stroke-width="5" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
-    </g>
-    <!-- header pill -->
-    <rect x="40" y="60" width="176" height="34" rx="17" fill="#ffffff"/>
-    <circle cx="60" cy="77" r="6" fill="#ff6b4a"/>
-    <text x="74" y="82" font-family="JetBrains Mono, monospace" font-size="13" fill="#101828">frota ao vivo</text>
-    <!-- car pins -->
-    <g>
-     <g transform="translate(70 290)"><circle r="16" fill="#2f55ff" opacity=".18"/><circle r="8" fill="#2f55ff"/><circle r="3" fill="#fff"/></g>
-     <g transform="translate(220 190)"><circle r="18" fill="#2f55ff" opacity=".18"/><circle r="8" fill="#2f55ff"/><circle r="3" fill="#fff"/></g>
-     <g transform="translate(260 260)"><circle r="8" fill="#2f55ff"/><circle r="3" fill="#fff"/></g>
-     <g transform="translate(110 150)"><circle r="8" fill="#2f55ff"/><circle r="3" fill="#fff"/></g>
-     <g transform="translate(330 300)"><circle r="8" fill="#2f55ff"/><circle r="3" fill="#fff"/></g>
-    </g>
-    <!-- vehicle marker with label -->
-    <g transform="translate(350 100)">
-     <circle r="22" fill="#ff6b4a" opacity=".22"/>
-     <path d="M0-14 L10 12 L0 6 L-10 12Z" fill="#ff6b4a"/>
-    </g>
-    <rect x="196" y="140" width="128" height="36" rx="10" fill="#101828"/>
-    <text x="210" y="163" font-family="JetBrains Mono, monospace" font-size="13" fill="#fff">62 km/h · ign ON</text>
-    <!-- phone -->
-    <g transform="translate(330 130) rotate(6)">
-     <rect x="8" y="12" width="160" height="290" rx="28" fill="#0d1a5c" opacity=".4"/>
-     <rect x="0" y="0" width="160" height="290" rx="28" fill="#101828"/>
-     <rect x="8" y="8" width="144" height="274" rx="22" fill="url(#g-scr)"/>
-     <rect x="60" y="14" width="40" height="8" rx="4" fill="#101828"/>
-     <text x="22" y="52" font-family="Sora, sans-serif" font-weight="700" font-size="15" fill="#101828">Preço Justo</text>
-     <text x="22" y="70" font-family="Inter, sans-serif" font-size="10" fill="#4a5568">Postos perto de você</text>
-     <g font-family="Inter, sans-serif" font-size="11" fill="#101828">
-      <rect x="18" y="84" width="124" height="44" rx="10" fill="#fff" stroke="#e4e7ee"/>
-      <circle cx="34" cy="106" r="7" fill="#2f55ff"/>
-      <text x="48" y="103">Gasolina</text><text x="48" y="118" fill="#4a5568" font-size="9">1,2 km</text>
-      <text x="100" y="110" font-weight="700" fill="#ff6b4a">5,79</text>
-      <rect x="18" y="136" width="124" height="44" rx="10" fill="#fff" stroke="#e4e7ee"/>
-      <circle cx="34" cy="158" r="7" fill="#2f55ff"/>
-      <text x="48" y="155">Etanol</text><text x="48" y="170" fill="#4a5568" font-size="9">2,0 km</text>
-      <text x="100" y="162" font-weight="700" fill="#ff6b4a">4,19</text>
-      <rect x="18" y="188" width="124" height="44" rx="10" fill="#fff" stroke="#e4e7ee"/>
-      <circle cx="34" cy="210" r="7" fill="#2f55ff"/>
-      <text x="48" y="207">Diesel</text><text x="48" y="222" fill="#4a5568" font-size="9">3,4 km</text>
-      <text x="100" y="214" font-weight="700" fill="#ff6b4a">6,02</text>
-     </g>
-     <rect x="18" y="244" width="124" height="28" rx="14" fill="#2f55ff"/>
-     <text x="80" y="262" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="11" fill="#fff">Abastecer</text>
-    </g>
-   </svg>
+  <div class="art">
+   <img src="img/paulo.webp" alt="Foto de Paulo Silva sorrindo, de óculos e jaqueta marrom" width="720" height="960" fetchpriority="high">
   </div>
  </div>
 </header>
