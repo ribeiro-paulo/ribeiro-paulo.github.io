@@ -183,27 +183,20 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
  <div class="wrap">
   <div>
    <p class="hi">Oi! Eu sou o</p>
-   <h1>Paulo Silva</h1>
-   <p class="lead">Desenvolvedor Front-end Sênior há 7 anos. Construo interfaces em Angular, React e TypeScript para produtos usados por centenas de milhares de pessoas, com micro-frontends, BFF e Design Systems.</p>
-   <div class="chips">Já trabalhei na
-    <span class="chip">Localiza&amp;Co</span>
-    <span class="chip">Mucuripe</span>
-    <span class="chip">Nheengatu</span>
-   </div>
+   <h1 id="nome">Paulo Silva</h1>
+   <p class="lead" id="resumo"></p>
+   <div class="chips" id="chips"></div>
    <div class="cta">
-    <a class="btn solid" href="https://www.linkedin.com/in/paulo-silva-developer" target="_blank" rel="noopener">
+    <a class="btn solid" id="cta-li" target="_blank" rel="noopener">
      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4V9.5Z"/></svg>
      LinkedIn</a>
-    <a class="btn" href="https://github.com/ribeiro-paulo" target="_blank" rel="noopener">
+    <a class="btn" id="cta-gh" target="_blank" rel="noopener">
      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
      GitHub</a>
    </div>
-   <p class="where">Manaus, AM · Disponível para remoto e híbrido</p>
+   <p class="where" id="onde"></p>
   </div>
-
-  <div class="art">
-   <img src="img/paulo.webp" alt="Foto de Paulo Silva sorrindo, de óculos e jaqueta marrom" width="720" height="960" fetchpriority="high">
-  </div>
+  <div class="art" id="foto"></div>
  </div>
 </header>
 
@@ -218,7 +211,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
  <div class="wrap">
   <div class="phead">
    <h2>Projetos em destaque</h2>
-   <p>Código aberto no meu <a href="https://github.com/ribeiro-paulo" target="_blank" rel="noopener">GitHub</a></p>
+   <p>Código aberto no meu <a id="gh-link" target="_blank" rel="noopener">GitHub</a></p>
   </div>
   <div id="feats"></div>
  </div>
@@ -235,17 +228,11 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
  <div class="wrap two">
   <div>
    <h2>Formação</h2>
-   <div class="list">
-    <div class="li"><h3>Análise e Desenvolvimento de Sistemas</h3><p>Faculdade Martha Falcão · 2023 - 2025</p></div>
-    <div class="li"><h3>Técnico em Informática</h3><p>Instituto Federal do Amazonas (IFAM) · 2017 - 2019</p></div>
-   </div>
+   <div class="list" id="formacao"></div>
   </div>
   <div>
    <h2>Idiomas</h2>
-   <div class="list">
-    <div class="li"><h3>Português</h3><p>Nativo</p></div>
-    <div class="li"><h3>Inglês</h3><p>Intermediário · leitura técnica e documentação</p></div>
-   </div>
+   <div class="list" id="idiomas"></div>
   </div>
  </div>
 </section>
@@ -254,66 +241,57 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
  <div class="wrap">
   <div>
    <h2>Vamos conversar?</h2>
-   <p class="lead">Estou aberto a vagas de Desenvolvedor Front-end Pleno/Sênior, remotas ou híbridas.</p>
+   <p class="lead" id="busca"></p>
   </div>
-  <div class="ways">
-   <a class="way" href="mailto:ribeiro.paulotm@gmail.com">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-    <span><small>E-mail</small>ribeiro.paulotm@gmail.com</span></a>
-   <a class="way" href="https://www.linkedin.com/in/paulo-silva-developer" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4V9.5Z"/></svg>
-    <span><small>LinkedIn</small>linkedin.com/in/paulo-silva-developer</span></a>
-   <a class="way" href="https://github.com/ribeiro-paulo" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-    <span><small>GitHub</small>github.com/ribeiro-paulo</span></a>
-  </div>
+  <div class="ways" id="ways"></div>
  </div>
 </section>
 
-<footer>Paulo Silva · Desenvolvedor Front-end</footer>
+<footer id="rodape"></footer>
 
 <script>
-{
+// Todo o conteúdo vem de dados.json (a mesma fonte do README do perfil no GitHub).
+(async()=>{
+const D=await (await fetch('dados.json',{cache:'no-cache'})).json();
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const rich=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>');
+const tags=l=>`<div class="tags">${l.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>`;
+const ico={
+ gh:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>',
+ li:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4V9.5Z"/></svg>',
+ mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+ ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
+};
+const img=(x,{lazy,dir='img/'}={})=>`<img src="${dir}${esc(x.arquivo)}" alt="${esc(x.alt)}" width="${x.largura}" height="${x.altura}"${lazy?' loading="lazy"':''} decoding="async">`;
+const mes=s=>s?s.split('-').reverse().join('/'):'Atual';
+const semEsquema=u=>u.replace(/^https?:\/\/(www\.)?/,'');
 
-const jobs=[
- {co:'Localiza&Co',role:'Desenvolvedor Full Stack',from:[2022,7],to:null,cur:true,
-  ctx:'Maior empresa de aluguel de carros e gestão de frotas da América Latina; squad de telemetria veicular.',
-  items:[
-   'Desenvolvi telemetria veicular em tempo real para <mark>mais de 600 mil veículos conectados</mark>: geolocalização em mapa, controle de velocidade e comandos remotos de bloqueio e ignição.',
-   'Criei micro-frontends em Angular e microsserviços em Node.js para o sistema de gestão de frotas.',
-   'Migrei código legado para micro-frontends, reduzindo acoplamento e permitindo deploys independentes.',
-   'Implementei Product Analytics e observabilidade em plataforma com <mark>234 mil sessões por mês</mark>.',
-   'Garanti qualidade com testes unitários em Jest.'],
-  tags:['TypeScript','Angular','Node.js','GraphQL','AWS','Datadog','Google Analytics','Jest'],
-  gal:[['localiza-time-mobitech','Foto do time de tecnologia da mobi7 com camisetas do mobiTech, no escritório',1000,613],
-       ['localiza-mobitech-meetup','Grupo do time no MobiTech MeetUp, em frente ao telão do evento',1000,750],
-       ['localiza-mobi7-frota','Site da mobi7, plataforma de gestão de frotas da Localiza, com carro conectado e indicadores de telemetria',1200,573]]},
- {co:'Mucuripe',role:'Desenvolvedor Full Stack',from:[2021,7],to:[2022,6],
-  ctx:'App de abastecimento para motoristas e plataforma de gestão financeira.',
-  items:[
-   'Desenvolvi o app <mark>Preço Justo</mark>, de abastecimento em postos de combustível, com React Native (Expo) e <mark>mais de 100 mil downloads</mark>.',
-   'Construí a plataforma administrativa de gestão financeira em Angular, com dashboards interativos em Chart.js.',
-   'Criei e consumi APIs RESTful e implementei autenticação com JWT e OAuth.'],
-  tags:['TypeScript','React Native','Expo','Angular','Node.js','MongoDB','Chart.js'],
-  gal:[['mucuripe-preco-justo-inicio','App Preço Justo: tela inicial com saldo, cashback e economia mensal',360,720],
-       ['mucuripe-preco-justo-loja','App Preço Justo: loja com gás de cozinha e troca de óleo em destaque',360,720]]},
- {co:'Nheengatu',role:'Desenvolvedor Front-end',from:[2021,1],to:[2022,7],
-  ctx:'Rede social com mensagens instantâneas, publicações e comunidades.',
-  items:[
-   'Desenvolvi a rede social em React com mensagens em tempo real (Socket.IO), publicações e gerenciamento de comunidades.',
-   'Planejei a arquitetura front-end, com diagramas e estrutura de código escalável.',
-   'Gerenciei o estado global com Redux e estilização modular com SCSS.'],
-  tags:['TypeScript','React','Redux','SCSS','Node.js','Socket.IO','MySQL']}
-];
-const pad=n=>String(n).padStart(2,'0');
-document.getElementById('jobs').innerHTML=jobs.map(j=>`
+// perfil
+const P=D.perfil;
+$('nome').textContent=P.nome;
+$('resumo').textContent=P.resumo;
+$('chips').innerHTML='Já trabalhei na '+D.experiencias.map(e=>`<span class="chip">${esc(e.empresa)}</span>`).join(' ');
+$('cta-li').href=P.linkedin; $('cta-gh').href=P.github; $('gh-link').href=P.github;
+$('onde').textContent=`${P.local} · ${P.disponibilidade}`;
+$('foto').innerHTML=img(P.foto).replace('<img','<img fetchpriority="high"');
+$('busca').textContent=P.busca;
+$('rodape').textContent=`${P.nome} · ${P.titulo}`;
+$('ways').innerHTML=[
+ [`mailto:${P.email}`,ico.mail,'E-mail',P.email],
+ [P.linkedin,ico.li,'LinkedIn',semEsquema(P.linkedin)],
+ [P.github,ico.gh,'GitHub',semEsquema(P.github)]
+].map(([h,i,l,t])=>`<a class="way" href="${esc(h)}"${h.startsWith('http')?' target="_blank" rel="noopener"':''}>${i}<span><small>${l}</small>${esc(t)}</span></a>`).join('');
+
+// experiência
+$('jobs').innerHTML=D.experiencias.map(j=>`
  <article class="job">
-  <div class="meta"><h3>${j.co.replace('&','&amp;')}</h3><p>${j.role}</p><p class="when">${pad(j.from[1])}/${j.from[0]} - ${j.to?`${pad(j.to[1])}/${j.to[0]}`:'Atual'}</p><p>${j.ctx.replace('&','&amp;')}</p></div>
-  <div><ul>${j.items.map(i=>`<li>${i}</li>`).join('')}</ul>
-  <div class="tags">${j.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
-  ${j.gal?`<div class="gal" role="region" aria-label="Imagens: ${j.co.replace('&','&amp;')}">
+  <div class="meta"><h3>${esc(j.empresa)}</h3><p>${esc(j.cargo)}</p><p class="when">${mes(j.inicio)} - ${mes(j.fim)}</p><p>${esc(j.contexto)}</p></div>
+  <div><ul>${j.conquistas.map(i=>`<li>${rich(i)}</li>`).join('')}</ul>
+  ${tags(j.tecnologias)}
+  ${j.imagens?.length?`<div class="gal" role="region" aria-label="Imagens: ${esc(j.empresa)}">
    <button class="gal-nav prev" type="button" aria-label="Imagem anterior">‹</button>
-   <div class="gal-strip">${j.gal.map(([f,a,w,h])=>`<a href="img/empresas/${f}.webp" target="_blank" rel="noopener"><img src="img/empresas/${f}.webp" alt="${a}" width="${w}" height="${h}" loading="lazy" decoding="async"></a>`).join('')}</div>
+   <div class="gal-strip">${j.imagens.map(x=>`<a href="img/${esc(x.arquivo)}" target="_blank" rel="noopener">${img(x,{lazy:true})}</a>`).join('')}</div>
    <button class="gal-nav next" type="button" aria-label="Próxima imagem">›</button>
   </div>`:''}</div>
  </article>`).join('');
@@ -324,39 +302,15 @@ document.querySelectorAll('.gal').forEach(g=>{
  st.addEventListener('scroll',upd,{passive:true});new ResizeObserver(upd).observe(st);st.querySelectorAll('img').forEach(i=>i.addEventListener('load',upd));upd();
 });
 
-
-const gh='https://github.com/ribeiro-paulo/';
-const ico={
- gh:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>',
- ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
-};
-// add a project here; img: [file in img/, alt, width, height]; ph:true for phone screenshots
-const P={
- pokedex:{repo:'pokedex-web',c:'#f9c22e',d:'Pokédex em Vue 3 que consome a PokéAPI: busca por nome, cartões coloridos por tipo e detalhes com evolução e movimentos.',
-  tags:['Vue.js 3','Vuetify','Vite'],demo:'https://pokedex-web-nu.vercel.app/',
-  img:[['pokedex-lista','Lista de Pokémon em cartões coloridos por tipo, com busca',1200,812],['pokedex-detalhes','Detalhes de um Pokémon com evolução e movimentos',1200,812]]},
- chs:{repo:'chs-sports',c:'#2f6b3a',d:'Plataforma para criar e acompanhar campeonatos de basquete, futebol e vôlei, com tabela e próximos jogos.',
-  tags:['JavaScript','Bootstrap','Firebase'],
-  img:[['chs-sports-campeonato','Página de campeonato com tabela de classificação e próximos jogos',1200,728],['chs-sports-atualizacoes','Feed de atualizações das partidas',1200,728]]},
- green:{repo:'greengrocer-app',c:'#2e9c3a',ph:true,d:'App de hortifrúti em Flutter com categorias, carrinho, pagamento via Pix e acompanhamento do pedido.',
-  tags:['Flutter','Dart','GetX'],
-  img:[['greengrocer-home','Tela inicial do Greengrocer com busca, categorias e produtos',410,820]]},
- easy:{repo:'easyLearn',c:'#f05a1e',ph:true,d:'App de ensino a distância: professores publicam cursos e alunos assistem às aulas.',
-  tags:['Kotlin','Android','Firebase'],
-  img:[['easylearning-introducao','Tela de introdução do EasyLearning',466,820],['easylearning-destaques','Tela de destaques com busca e cursos',466,820],['easylearning-aula','Player de aula com material de apoio',466,820]]},
- socorra:{repo:'SocorraMeV2',c:'#1565c0',ph:true,d:'App de emergência que envia a localização por GPS e aciona polícia, bombeiros, ambulância ou contatos.',
-  tags:['Java','Android','Firebase'],
-  img:[['socorrame-principal','Tela principal com botões para chamar polícia, bombeiros, ambulância ou contato',461,820]]}
-};
-const rows=[{big:'pokedex',side:['chs','green']},{big:'easy',side:['socorra'],rev:true}];
-const im=([f,a,w,h],lazy)=>`<img src="img/${f}.webp" alt="${a}" width="${w}" height="${h}"${lazy?' loading="lazy"':''} decoding="async">`;
-const big=(k,sm)=>{const p=P[k];return `<article class="big${sm?' sm':''}" style="--c:${p.c}">
- <div class="slides" tabindex="0" aria-label="Imagens de ${p.repo}">${p.img.map((x,i)=>`<div class="slide${p.ph?' ph':''}">${im(x,i>0)}</div>`).join('')}</div>
- ${p.img.length>1?`<span class="count" aria-hidden="true">1 / ${p.img.length}</span><button class="snav prev" type="button" aria-label="Imagem anterior">‹</button><button class="snav next" type="button" aria-label="Próxima imagem">›</button>`:''}
- <div class="cap"><div><h3>${p.repo}</h3><p>${p.d}</p></div>
-  <div class="rbtns"><a class="rbtn${p.demo?' dark':''}" href="${gh+p.repo}" target="_blank" rel="noopener" aria-label="Código de ${p.repo} no GitHub">${ico.gh}</a>${p.demo?`<a class="rbtn" href="${p.demo}" target="_blank" rel="noopener" aria-label="Abrir ${p.repo} online">${ico.ext}</a>`:''}</div></div>
+// projetos
+const PR=Object.fromEntries(D.projetos.lista.map(p=>[p.repo,p]));
+const card=(k,sm)=>{const p=PR[k],url=`${P.github}/${p.repo}`;return `<article class="big${sm?' sm':''}" style="--c:${esc(p.cor)}">
+ <div class="slides" tabindex="0" aria-label="Imagens de ${esc(p.repo)}">${p.imagens.map((x,i)=>`<div class="slide${p.celular?' ph':''}">${img(x,{lazy:i>0})}</div>`).join('')}</div>
+ ${p.imagens.length>1?`<span class="count" aria-hidden="true">1 / ${p.imagens.length}</span><button class="snav prev" type="button" aria-label="Imagem anterior">‹</button><button class="snav next" type="button" aria-label="Próxima imagem">›</button>`:''}
+ <div class="cap"><div><h3>${esc(p.repo)}</h3><p>${esc(p.descricao)}</p></div>
+  <div class="rbtns"><a class="rbtn${p.demo?' dark':''}" href="${esc(url)}" target="_blank" rel="noopener" aria-label="Código de ${esc(p.repo)} no GitHub">${ico.gh}</a>${p.demo?`<a class="rbtn" href="${esc(p.demo)}" target="_blank" rel="noopener" aria-label="Abrir ${esc(p.repo)} online">${ico.ext}</a>`:''}</div></div>
 </article>`};
-document.getElementById('feats').innerHTML=rows.map(r=>`<div class="pgrid${r.rev?' rev':''}">${big(r.big)}<div class="pcol">${r.side.map(k=>big(k,true)).join('')}</div></div>`).join('');
+$('feats').innerHTML=D.projetos.linhas.map(r=>`<div class="pgrid${r.invertida?' rev':''}">${card(r.grande)}<div class="pcol">${r.lado.map(k=>card(k,true)).join('')}</div></div>`).join('');
 document.querySelectorAll('.big').forEach(b=>{
  const st=b.querySelector('.slides'),pv=b.querySelector('.prev'),nx=b.querySelector('.next'),ct=b.querySelector('.count');
  if(!pv)return;const n=st.children.length;
@@ -365,16 +319,11 @@ document.querySelectorAll('.big').forEach(b=>{
  st.addEventListener('scroll',upd,{passive:true});upd();
 });
 
-const sk=[
- ['Front-end',['Angular','React','React Native','Vue.js','TypeScript','JavaScript','HTML5','CSS3','SCSS','Styled-Components']],
- ['Arquitetura',['Micro-frontends','BFF','Design Systems','SPA','Responsividade','Acessibilidade']],
- ['Estado e dados',['Redux','RxJS','GraphQL','REST','WebSockets']],
- ['UI e visualização',['Material UI','Angular Material','Bootstrap','Chart.js']],
- ['Back-end',['Node.js','NestJS','Java','Microsserviços','MongoDB','MySQL']],
- ['Qualidade, cloud e ferramentas',['Jest','Clean Code','AWS','Docker','CI/CD','Datadog','Google Analytics','Git','Jira','Scrum']]
-];
-document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div class="sk"><h3>${h}</h3><div class="tags">${l.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`).join('');
-}
+// competências, formação, idiomas
+$('sk').innerHTML=D.competencias.map(c=>`<div class="sk"><h3>${esc(c.grupo)}</h3>${tags(c.itens)}</div>`).join('');
+$('formacao').innerHTML=D.formacao.map(f=>`<div class="li"><h3>${esc(f.curso)}</h3><p>${esc(f.instituicao)} · ${esc(f.periodo)}</p></div>`).join('');
+$('idiomas').innerHTML=D.idiomas.map(l=>`<div class="li"><h3>${esc(l.idioma)}</h3><p>${esc(l.nivel)}</p></div>`).join('');
+})();
 </script>
 </body>
 </html>

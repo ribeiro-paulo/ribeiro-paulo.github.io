@@ -1,0 +1,153 @@
+{
+  "_comentario": "Fonte única do portfólio (index.html) e do README do perfil no GitHub (gerado por um Action em ribeiro-paulo/ribeiro-paulo). Use **texto** para destacar. Imagens ficam em img/.",
+  "perfil": {
+    "nome": "Paulo Silva",
+    "titulo": "Desenvolvedor Front-end",
+    "resumo": "Desenvolvedor Front-end Sênior há 7 anos. Construo interfaces em Angular, React e TypeScript para produtos usados por centenas de milhares de pessoas, com micro-frontends, BFF e Design Systems.",
+    "local": "Manaus, AM",
+    "disponibilidade": "Disponível para remoto e híbrido",
+    "busca": "Estou aberto a vagas de Desenvolvedor Front-end Pleno/Sênior, remotas ou híbridas.",
+    "foto": { "arquivo": "paulo.webp", "alt": "Foto de Paulo Silva sorrindo, de óculos e jaqueta marrom", "largura": 720, "altura": 960 },
+    "site": "https://ribeiro-paulo.github.io",
+    "email": "ribeiro.paulotm@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/paulo-silva-developer",
+    "github": "https://github.com/ribeiro-paulo",
+    "usuarioGithub": "ribeiro-paulo"
+  },
+  "experiencias": [
+    {
+      "empresa": "Localiza&Co",
+      "cargo": "Desenvolvedor Full Stack",
+      "inicio": "2022-07",
+      "fim": null,
+      "contexto": "Maior empresa de aluguel de carros e gestão de frotas da América Latina; squad de telemetria veicular.",
+      "conquistas": [
+        "Desenvolvi telemetria veicular em tempo real para **mais de 600 mil veículos conectados**: geolocalização em mapa, controle de velocidade e comandos remotos de bloqueio e ignição.",
+        "Criei micro-frontends em Angular e microsserviços em Node.js para o sistema de gestão de frotas.",
+        "Migrei código legado para micro-frontends, reduzindo acoplamento e permitindo deploys independentes.",
+        "Implementei Product Analytics e observabilidade em plataforma com **234 mil sessões por mês**.",
+        "Garanti qualidade com testes unitários em Jest."
+      ],
+      "tecnologias": ["TypeScript", "Angular", "Node.js", "GraphQL", "AWS", "Datadog", "Google Analytics", "Jest"],
+      "imagens": [
+        { "arquivo": "empresas/localiza-time-mobitech.webp", "alt": "Foto do time de tecnologia da mobi7 com camisetas do mobiTech, no escritório", "largura": 1000, "altura": 613 },
+        { "arquivo": "empresas/localiza-mobitech-meetup.webp", "alt": "Grupo do time no MobiTech MeetUp, em frente ao telão do evento", "largura": 1000, "altura": 750 },
+        { "arquivo": "empresas/localiza-mobi7-frota.webp", "alt": "Site da mobi7, plataforma de gestão de frotas da Localiza, com carro conectado e indicadores de telemetria", "largura": 1200, "altura": 573 }
+      ]
+    },
+    {
+      "empresa": "Mucuripe",
+      "cargo": "Desenvolvedor Full Stack",
+      "inicio": "2021-07",
+      "fim": "2022-06",
+      "contexto": "App de abastecimento para motoristas e plataforma de gestão financeira.",
+      "conquistas": [
+        "Desenvolvi o app **Preço Justo**, de abastecimento em postos de combustível, com React Native (Expo) e **mais de 100 mil downloads**.",
+        "Construí a plataforma administrativa de gestão financeira em Angular, com dashboards interativos em Chart.js.",
+        "Criei e consumi APIs RESTful e implementei autenticação com JWT e OAuth."
+      ],
+      "tecnologias": ["TypeScript", "React Native", "Expo", "Angular", "Node.js", "MongoDB", "Chart.js"],
+      "imagens": [
+        { "arquivo": "empresas/mucuripe-preco-justo-inicio.webp", "alt": "App Preço Justo: tela inicial com saldo, cashback e economia mensal", "largura": 360, "altura": 720 },
+        { "arquivo": "empresas/mucuripe-preco-justo-loja.webp", "alt": "App Preço Justo: loja com gás de cozinha e troca de óleo em destaque", "largura": 360, "altura": 720 }
+      ]
+    },
+    {
+      "empresa": "Nheengatu",
+      "cargo": "Desenvolvedor Front-end",
+      "inicio": "2021-01",
+      "fim": "2022-07",
+      "contexto": "Rede social com mensagens instantâneas, publicações e comunidades.",
+      "conquistas": [
+        "Desenvolvi a rede social em React com mensagens em tempo real (Socket.IO), publicações e gerenciamento de comunidades.",
+        "Planejei a arquitetura front-end, com diagramas e estrutura de código escalável.",
+        "Gerenciei o estado global com Redux e estilização modular com SCSS."
+      ],
+      "tecnologias": ["TypeScript", "React", "Redux", "SCSS", "Node.js", "Socket.IO", "MySQL"],
+      "imagens": []
+    }
+  ],
+  "projetos": {
+    "_layout": "Cada linha tem um card grande e cards menores ao lado; invertida coloca o grande à direita.",
+    "linhas": [
+      { "grande": "pokedex-web", "lado": ["chs-sports", "greengrocer-app"] },
+      { "grande": "easyLearn", "lado": ["SocorraMeV2"], "invertida": true }
+    ],
+    "lista": [
+      {
+        "repo": "pokedex-web",
+        "nome": "Pokédex Web",
+        "cor": "#f9c22e",
+        "descricao": "Pokédex em Vue 3 que consome a PokéAPI: busca por nome, cartões coloridos por tipo e detalhes com evolução e movimentos.",
+        "tecnologias": ["Vue.js 3", "Vuetify", "Vite"],
+        "demo": "https://pokedex-web-nu.vercel.app/",
+        "imagens": [
+          { "arquivo": "pokedex-lista.webp", "alt": "Lista de Pokémon em cartões coloridos por tipo, com busca", "largura": 1200, "altura": 812 },
+          { "arquivo": "pokedex-detalhes.webp", "alt": "Detalhes de um Pokémon com evolução e movimentos", "largura": 1200, "altura": 812 }
+        ]
+      },
+      {
+        "repo": "chs-sports",
+        "nome": "CHS Sports",
+        "cor": "#2f6b3a",
+        "descricao": "Plataforma para criar e acompanhar campeonatos de basquete, futebol e vôlei, com tabela e próximos jogos.",
+        "tecnologias": ["JavaScript", "Bootstrap", "Firebase"],
+        "imagens": [
+          { "arquivo": "chs-sports-campeonato.webp", "alt": "Página de campeonato com tabela de classificação e próximos jogos", "largura": 1200, "altura": 728 },
+          { "arquivo": "chs-sports-atualizacoes.webp", "alt": "Feed de atualizações das partidas", "largura": 1200, "altura": 728 }
+        ]
+      },
+      {
+        "repo": "greengrocer-app",
+        "nome": "Greengrocer",
+        "cor": "#2e9c3a",
+        "celular": true,
+        "descricao": "App de hortifrúti em Flutter com categorias, carrinho, pagamento via Pix e acompanhamento do pedido.",
+        "tecnologias": ["Flutter", "Dart", "GetX"],
+        "imagens": [
+          { "arquivo": "greengrocer-home.webp", "alt": "Tela inicial do Greengrocer com busca, categorias e produtos", "largura": 410, "altura": 820 }
+        ]
+      },
+      {
+        "repo": "easyLearn",
+        "nome": "EasyLearning",
+        "cor": "#f05a1e",
+        "celular": true,
+        "descricao": "App de ensino a distância: professores publicam cursos e alunos assistem às aulas.",
+        "tecnologias": ["Kotlin", "Android", "Firebase"],
+        "imagens": [
+          { "arquivo": "easylearning-introducao.webp", "alt": "Tela de introdução do EasyLearning", "largura": 466, "altura": 820 },
+          { "arquivo": "easylearning-destaques.webp", "alt": "Tela de destaques com busca e cursos", "largura": 466, "altura": 820 },
+          { "arquivo": "easylearning-aula.webp", "alt": "Player de aula com material de apoio", "largura": 466, "altura": 820 }
+        ]
+      },
+      {
+        "repo": "SocorraMeV2",
+        "nome": "Socorra-Me",
+        "cor": "#1565c0",
+        "celular": true,
+        "descricao": "App de emergência que envia a localização por GPS e aciona polícia, bombeiros, ambulância ou contatos.",
+        "tecnologias": ["Java", "Android", "Firebase"],
+        "imagens": [
+          { "arquivo": "socorrame-principal.webp", "alt": "Tela principal com botões para chamar polícia, bombeiros, ambulância ou contato", "largura": 461, "altura": 820 }
+        ]
+      }
+    ]
+  },
+  "competencias": [
+    { "grupo": "Front-end", "itens": ["Angular", "React", "React Native", "Vue.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "SCSS", "Styled-Components"] },
+    { "grupo": "Arquitetura", "itens": ["Micro-frontends", "BFF", "Design Systems", "SPA", "Responsividade", "Acessibilidade"] },
+    { "grupo": "Estado e dados", "itens": ["Redux", "RxJS", "GraphQL", "REST", "WebSockets"] },
+    { "grupo": "UI e visualização", "itens": ["Material UI", "Angular Material", "Bootstrap", "Chart.js"] },
+    { "grupo": "Back-end", "itens": ["Node.js", "NestJS", "Java", "Microsserviços", "MongoDB", "MySQL"] },
+    { "grupo": "Qualidade, cloud e ferramentas", "itens": ["Jest", "Clean Code", "AWS", "Docker", "CI/CD", "Datadog", "Google Analytics", "Git", "Jira", "Scrum"] }
+  ],
+  "formacao": [
+    { "curso": "Análise e Desenvolvimento de Sistemas", "instituicao": "Faculdade Martha Falcão", "periodo": "2023 - 2025" },
+    { "curso": "Técnico em Informática", "instituicao": "Instituto Federal do Amazonas (IFAM)", "periodo": "2017 - 2019" }
+  ],
+  "idiomas": [
+    { "idioma": "Português", "nivel": "Nativo" },
+    { "idioma": "Inglês", "nivel": "Intermediário · leitura técnica e documentação" }
+  ]
+}
