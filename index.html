@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paulo Silva — Front-end</title>
-<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, linha do tempo de experiências, projetos em destaque com capturas de tela de apps e sites, competências técnicas, formação e contato. Visual de site pessoal com faixa azul e foto de perfil com cantos arredondados, também chamado de site-currículo ou landing page de dev.">
+<meta name="claude:search" content="Portfólio pessoal de um desenvolvedor front-end, em página única. Mostra apresentação, experiências com fotos e telas, projetos em destaque com capturas de tela de apps e sites, competências técnicas, formação e contato. Visual de site pessoal com faixa azul e foto de perfil com cantos arredondados, também chamado de site-currículo ou landing page de dev.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -276,7 +276,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:ce
 {
 
 const jobs=[
- {co:'Localiza&Co',role:'Desenvolvedor Full Stack (foco Front-end)',from:[2022,7],to:[2026,12],cur:true,
+ {co:'Localiza&Co',role:'Desenvolvedor Full Stack',from:[2022,7],to:null,cur:true,
   ctx:'Maior empresa de aluguel de carros e gestão de frotas da América Latina; squad de telemetria veicular.',
   items:[
    'Desenvolvi telemetria veicular em tempo real para <mark>mais de 600 mil veículos conectados</mark>: geolocalização em mapa, controle de velocidade e comandos remotos de bloqueio e ignição.',
@@ -308,7 +308,7 @@ const jobs=[
 const pad=n=>String(n).padStart(2,'0');
 document.getElementById('jobs').innerHTML=jobs.map(j=>`
  <article class="job">
-  <div class="meta"><h3>${j.co.replace('&','&amp;')}</h3><p>${j.role}</p><p class="when">${pad(j.from[1])}/${j.from[0]} - ${pad(j.to[1])}/${j.to[0]}</p><p>${j.ctx.replace('&','&amp;')}</p></div>
+  <div class="meta"><h3>${j.co.replace('&','&amp;')}</h3><p>${j.role}</p><p class="when">${pad(j.from[1])}/${j.from[0]} - ${j.to?`${pad(j.to[1])}/${j.to[0]}`:'Atual'}</p><p>${j.ctx.replace('&','&amp;')}</p></div>
   <div><ul>${j.items.map(i=>`<li>${i}</li>`).join('')}</ul>
   <div class="tags">${j.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
   ${j.gal?`<div class="gal" role="region" aria-label="Imagens: ${j.co.replace('&','&amp;')}">
